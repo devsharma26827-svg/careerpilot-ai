@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+google-genai
+PyPDF2>=3.0.0
+pandas
+python-dotenv>=1.0.0
+fpdf2>=2.7.8
+plotly>=5.18.0
